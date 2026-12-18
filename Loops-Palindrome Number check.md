@@ -34,7 +34,7 @@ else:
 ```
 ## Output
 
-<img width="501" height="203" alt="image" src="https://github.com/user-attachments/assets/0e2716fe-9c34-4aac-bcf6-ae69cab0526f" />
+<img width="381" height="85" alt="Screenshot 2026-12-18 123912" src="https://github.com/user-attachments/assets/2cede6d7-8485-429a-990c-49c2b79525a8" />
 
 
 ## Result
