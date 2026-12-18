@@ -18,7 +18,8 @@ print("Sum is:", f(a, b))
 
 ## Output
 
-<img width="453" height="248" alt="image" src="https://github.com/user-attachments/assets/1718e87e-603e-4c8b-aa4c-2c5718318865" />
+<img width="327" height="141" alt="Screenshot 2026-12-18 123602" src="https://github.com/user-attachments/assets/8f441f3c-9e78-40a0-bc69-50cbd5f435fe" />
+
 
 
 ## Result
