@@ -17,7 +17,7 @@ print("Binary representation of", a, "is:", binary_value)
 
 ## Output
 
-<img width="482" height="194" alt="image" src="https://github.com/user-attachments/assets/831cc3ca-ee6b-4465-ac8b-9625b5238b0e" />
+<img width="590" height="47" alt="Screenshot 2026-12-18 123424" src="https://github.com/user-attachments/assets/60867f79-2d40-4d86-a51c-c25844a45d27" />
 
 
 ## Result
