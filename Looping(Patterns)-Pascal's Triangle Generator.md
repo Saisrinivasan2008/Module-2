@@ -49,7 +49,8 @@ for n in range(rows):
 
 ## Sample Output
 
-<img width="524" height="398" alt="image" src="https://github.com/user-attachments/assets/4e6b7f50-50f8-4603-8fd0-d35bb88af2ef" />
+<img width="400" height="397" alt="Screenshot 2026-12-18 123735" src="https://github.com/user-attachments/assets/d113cf98-9d38-4b64-9bdf-d8b6133f8204" />
+
 
 
 ## Result
