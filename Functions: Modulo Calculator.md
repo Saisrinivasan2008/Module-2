@@ -27,7 +27,8 @@ result(a, b)
 
 ## Output
 
-<img width="436" height="261" alt="image" src="https://github.com/user-attachments/assets/f4a4325e-e3f7-408c-8d9c-87cc59547276" />
+<img width="385" height="117" alt="Screenshot 2026-12-18 123213" src="https://github.com/user-attachments/assets/cecb926f-4688-40c3-902c-c09f84dda619" />
+
 
 
 ## Result
